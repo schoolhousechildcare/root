@@ -1,34 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta name="description" content="School House Childcare offers licensed, 8-child capacity multi-age daycare in Central Coquitlam. Secure your spot in our play-based learning program today.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Licensed Family Childcare in Coquitlam, BC | School House Childcare</title>
+    <meta name="description" content="Licensed multi-age family childcare at 1506 Austin Avenue, Coquitlam (max 8 children). Serving families within 6 km across Austin Heights, Maillardville, Burquitlam, Port Moody & East Burnaby.">
     <link rel="canonical" href="https://schoolhousechildcare.ca/">
 
-    <meta property="og:title" content="School House Childcare | Play Based Learning and Emergent Curriculum">
-    <meta property="og:description" content="Now accepting registrations for our 8-child licensed home-based childcare in Coquitlam.">
+    <meta property="og:title" content="School House Childcare | Licensed Family Childcare in Coquitlam, BC">
+    <meta property="og:description" content="Now accepting registrations for our 8-child licensed family childcare at 1506 Austin Avenue, Coquitlam. Play-based learning & emergent curriculum.">
     <meta property="og:image" content="https://schoolhousechildcare.ca/og-image.jpg">
-    <meta property="og:url" content="https://schoolhousechildcare.ca">
+    <meta property="og:url" content="https://schoolhousechildcare.ca/">
+    <meta property="og:type" content="website">
+
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Childcare",
+      "@type": "ChildCare",
       "name": "School House Childcare",
-      "image": "https://schoolhousechildcare.ca/logo.jpg",
-      "url": "https://schoolhousechildcare.ca",
-      "telephone": "+1 672-867-4002",
+      "image": "https://raw.githubusercontent.com/schoolhousechildcare/root/102d0757a520bf57d63d641a53a8d739fc3f777e/Logo%20School%20House.png",
+      "url": "https://schoolhousechildcare.ca/",
+      "telephone": "+1-672-867-4002",
+      "email": "schoolhousechildcare@outlook.com",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "1506 Austin Avenue",
         "addressLocality": "Coquitlam",
         "addressRegion": "BC",
-        "postalCode": "V3k3P7",
+        "postalCode": "V3K 3P7",
         "addressCountry": "CA"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 49.2838,
-        "longitude": -122.7932
+        "latitude": 49.2485,
+        "longitude": -122.8485
       },
+      "areaServed": [
+        { "@type": "City", "name": "Coquitlam" },
+        { "@type": "City", "name": "Port Moody" },
+        { "@type": "City", "name": "Port Coquitlam" },
+        { "@type": "City", "name": "Burnaby" },
+        { "@type": "Neighborhood", "name": "Austin Heights" },
+        { "@type": "Neighborhood", "name": "Maillardville" },
+        { "@type": "Neighborhood", "name": "Burquitlam" },
+        { "@type": "Neighborhood", "name": "Como Lake" },
+        { "@type": "Neighborhood", "name": "Blue Mountain" }
+      ],
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": [
@@ -43,20 +60,20 @@
       },
       "contactPoint": {
         "@type": "ContactPoint",
-        "telephone": "+1-604-XXX-XXXX",
-        "contactType": "Enquiries"
+        "telephone": "+1-672-867-4002",
+        "contactType": "Enquiries",
+        "areaServed": "CA",
+        "availableLanguage": "English"
       },
-      "description": "Licensed in-home multi-age childcare facility in Central Coquitlam with an 8-child capacity, focusing on Play-based learning and Emergent Curriculum educational philosophies.",
+      "description": "Licensed in-home multi-age family childcare facility at 1506 Austin Avenue in Coquitlam, BC with an 8-child capacity, focusing on Play-based learning and Emergent Curriculum educational philosophies.",
       "parentOrganization": {
         "@type": "Organization",
         "name": "Kubo Holdings Inc."
       }
     }
     </script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>School House Childcare | Coquitlam</title>
-    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght=400;600;700&family=Nunito:wght=400;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
             --primary-blue: #2A5C9A;
@@ -127,7 +144,7 @@
         nav a:hover { color: var(--warm-orange); }
 
         .hero {
-            background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)), 
+            background: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)), 
                         url('https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1350&q=80');
             background-size: cover;
             background-position: center;
@@ -136,8 +153,19 @@
         }
 
         .hero-img { max-width: 180px; margin-bottom: 20px; }
+        .hero-badge {
+            display: inline-block;
+            background: #eef6ff;
+            color: var(--primary-blue);
+            font-weight: 700;
+            font-size: 0.9rem;
+            padding: 6px 16px;
+            border-radius: 50px;
+            margin-bottom: 14px;
+            border: 1px solid rgba(42, 92, 154, 0.2);
+        }
         .hero h1 { font-family: 'Quicksand'; font-size: 3.2rem; color: var(--primary-blue); margin: 0; line-height: 1.2; }
-        .hero p { font-size: 1.2rem; margin-top: 15px; color: #555; }
+        .hero p { font-size: 1.2rem; margin-top: 15px; color: #444; max-width: 720px; margin-left: auto; margin-right: auto; }
 
         section { padding: 80px 10%; border-bottom: 1px solid #eee; }
         h2 { font-family: 'Quicksand'; font-size: 2.2rem; text-align: center; color: var(--primary-blue); margin-bottom: 40px; }
@@ -155,6 +183,22 @@
 
         .safety-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
         .safety-card { background: #f0f7ff; padding: 25px; border-radius: 20px; border-left: 5px solid var(--warm-orange); }
+
+        .neighborhood-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 25px;
+        }
+        .neighborhood-tag {
+            background: #f0f7ff;
+            color: var(--primary-blue);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
 
         /* Prominent Methodologies Section Styling */
         .methodologies-card {
@@ -224,6 +268,8 @@
         }
 
         .footer-left p { margin: 5px 0; }
+        .footer-left a { color: rgba(255, 255, 255, 0.9); text-decoration: none; }
+        .footer-left a:hover { color: var(--warm-orange); }
         .footer-left .copyright { opacity: 0.5; font-size: 0.8rem; margin-top: 15px; }
 
         .footer-right { text-align: right; min-width: 150px; }
@@ -254,7 +300,6 @@
                 padding: 15px 5%;
             }
 
-            /* Brought back navigation row styling for mobile screens */
             nav { 
                 display: flex; 
                 flex-wrap: wrap;
@@ -269,7 +314,7 @@
             }
 
             .hero h1 { font-size: 2.2rem; }
-            .brand-text { display: none; } /* Hides the brand typography on small devices to prioritize layout space */
+            .brand-text { display: none; }
             
             .methodologies-card { padding: 40px 20px; }
             .methodologies-card p { font-size: 1.1rem; }
@@ -287,7 +332,7 @@
     <!-- Combined logo and brand text into a single home link wrapper -->
     <a href="index.html" class="header-left-link">
         <div class="header-logo">
-            <img src="https://raw.githubusercontent.com/schoolhousechildcare/root/102d0757a520bf57d63d641a53a8d739fc3f777e/Logo%20School%20House.png" alt="School House Childcare Logo">
+            <img src="https://raw.githubusercontent.com/schoolhousechildcare/root/102d0757a520bf57d63d641a53a8d739fc3f777e/Logo%20School%20House.png" alt="School House Childcare Logo - Coquitlam Family Daycare">
         </div>
         <div class="brand-text">School House<br><span style="font-size: 0.8rem; color: var(--soft-green);">Childcare</span></div>
     </a>
@@ -302,9 +347,10 @@
 </header>
 
 <section class="hero">
-    <img src="https://raw.githubusercontent.com/schoolhousechildcare/root/102d0757a520bf57d63d641a53a8d739fc3f777e/Logo%20School%20House.png" alt="School House Logo" class="hero-img">
+    <img src="https://raw.githubusercontent.com/schoolhousechildcare/root/102d0757a520bf57d63d641a53a8d739fc3f777e/Logo%20School%20House.png" alt="School House Family Childcare Coquitlam Logo" class="hero-img">
+    <div><span class="hero-badge">Licensed Multi-Age Family Childcare • Max 8 Children</span></div>
     <h1>Nurturing Curiosity,<br>One Playful Day at a Time.</h1>
-    <p>Licensed Childcare at Austin Ave, Coquitlam.</p>
+    <p>Licensed in-home family childcare at <strong>1506 Austin Avenue, Coquitlam, BC</strong> — conveniently located for families in Austin Heights, Maillardville, Burquitlam, Port Moody &amp; East Burnaby.</p>
     <a href="#methodologies" style="text-decoration:none;"><button style="background:var(--warm-orange); color:white; border:none; padding:18px 35px; border-radius:35px; font-weight:700; cursor:pointer; font-size: 1.1rem; margin-top: 20px;">Explore Our Approach</button></a>
 </section>
 
@@ -313,11 +359,11 @@
     <div class="grid">
         <div class="card">
             <h3>Indoor Play Studio</h3>
-            <p>Our dedicated space is designed for messy play, storytelling, and early cognitive discovery.</p>
+            <p>Our dedicated home-based space is designed for messy play, storytelling, and early cognitive discovery in a calm, small-group setting.</p>
         </div>
         <div class="card">
             <h3>Secure Outdoor Space</h3>
-            <p>A fully fenced backyard area allows for daily fresh air and nature exploration.</p>
+            <p>A fully fenced backyard area allows for daily fresh air, gross-motor play, and hands-on nature exploration.</p>
         </div>
     </div>
 </section>
@@ -325,7 +371,7 @@
 <section id="guidance" style="background: #f9fbfd;">
     <h2>Guidance & Growth</h2>
     <div class="card" style="max-width: 800px; margin: 0 auto;">
-        <p>Our small-group setting (max 8 children) allows for personalized emotional support and co-regulation.</p>
+        <p>Our licensed multi-age family daycare setting (max 8 children) allows for personalized emotional support and co-regulation.</p>
         <ul class="feature-list" style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
             <li>Positive Redirection</li>
             <li>Emotional Co-Regulation</li>
@@ -343,7 +389,7 @@
     <div class="safety-grid">
         <div class="safety-card"><h3>Scent-Free Facility</h3><p>Using fragrance-free, eco-friendly cleaners.</p></div>
         <div class="safety-card"><h3>Allergy Aware</h3><p>100% nut-free environment.</p></div>
-        <div class="safety-card"><h3>Safe Drop-off</h3><p>Designated area at 1506 Austin Ave.</p></div>
+        <div class="safety-card"><h3>Safe Drop-off</h3><p>Designated area at 1506 Austin Avenue.</p></div>
         <div class="safety-card"><h3>Daily Wellness</h3><p>Consistent health screenings.</p></div>
     </div>
 </section>
@@ -361,6 +407,25 @@
     </div>
 </section>
 
+<!-- LOCAL NEIGHBORHOOD COVERAGE SECTION (6 KM RADIUS SEO) -->
+<section id="location">
+    <h2>Conveniently Located for Local Families</h2>
+    <div class="card" style="max-width: 800px; margin: 0 auto; text-align: center;">
+        <p style="font-size: 1.05rem; line-height: 1.6; color: #4a5568; margin-top: 0;">
+            Located at <strong>1506 Austin Avenue in Central Coquitlam</strong> (minutes from Highway 1, Lougheed Highway, and Como Lake), our licensed family childcare center is an easy 5–10 minute drive for commuting parents across the Tri-Cities and East Burnaby:
+        </p>
+        <div class="neighborhood-tags">
+            <span class="neighborhood-tag">Austin Heights</span>
+            <span class="neighborhood-tag">Maillardville</span>
+            <span class="neighborhood-tag">Como Lake &amp; Blue Mountain</span>
+            <span class="neighborhood-tag">Burquitlam &amp; Lougheed</span>
+            <span class="neighborhood-tag">Port Moody</span>
+            <span class="neighborhood-tag">West Port Coquitlam</span>
+            <span class="neighborhood-tag">East Burnaby</span>
+        </div>
+    </div>
+</section>
+
 <!-- PROMINENT METHODOLOGIES CTA SECTION -->
 <section id="methodologies" style="background: linear-gradient(135deg, #fff9f0 0%, #f0f7ff 100%); padding: 100px 10%;">
     <div class="methodologies-card">
@@ -373,10 +438,12 @@
 <footer class="site-footer">
     <div class="footer-left">
         <img src="https://raw.githubusercontent.com/schoolhousechildcare/root/102d0757a520bf57d63d641a53a8d739fc3f777e/Logo%20School%20House.png" 
-             alt="School House Logo" 
+             alt="School House Childcare Logo" 
              style="height: 50px; margin-bottom: 10px; mix-blend-mode: normal; filter: none; background: white; padding: 6px; border-radius: 12px;">
-        <p><strong>School House Childcare</strong> | Coquitlam, BC</p>
-        <p class="copyright">&copy; 2026 All Rights Reserved.</p>
+        <p><strong>School House Childcare</strong></p>
+        <p>1506 Austin Avenue, Coquitlam, BC V3K 3P7</p>
+        <p>Phone: <a href="tel:+16728674002">(672) 867-4002</a></p>
+        <p class="copyright">&copy; 2026 School House Childcare. All Rights Reserved.</p>
     </div>
 
     <div class="footer-right">
