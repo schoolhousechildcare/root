@@ -83,10 +83,19 @@
             --text-main: #2D3436;
         }
 
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
         /* Image transparency & quality fix */
         .header-logo img, .hero-img {
             mix-blend-mode: multiply;
             filter: contrast(120%);
+        }
+
+        html, body {
+            overflow-x: hidden;
+            max-width: 100%;
         }
 
         body {
@@ -118,7 +127,7 @@
         }
 
         .header-logo { height: 60px; display: flex; align-items: center; }
-        .header-logo img { height: 100%; width: auto; }
+        .header-logo img { height: 100%; width: auto; max-width: 100%; }
 
         .brand-text {
             font-family: 'Quicksand', sans-serif;
@@ -152,7 +161,7 @@
             padding: 100px 10%;
         }
 
-        .hero-img { max-width: 180px; margin-bottom: 20px; }
+        .hero-img { max-width: 180px; width: 100%; height: auto; margin-bottom: 20px; }
         .hero-badge {
             display: inline-block;
             background: #eef6ff;
@@ -168,20 +177,22 @@
         .hero p { font-size: 1.2rem; margin-top: 15px; color: #444; max-width: 720px; margin-left: auto; margin-right: auto; }
 
         section { padding: 80px 10%; border-bottom: 1px solid #eee; }
-        h2 { font-family: 'Quicksand'; font-size: 2.2rem; text-align: center; color: var(--primary-blue); margin-bottom: 40px; }
+        section > *:not(style) { max-width: 1280px; margin-left: auto; margin-right: auto; }
+        h2 { font-family: 'Quicksand'; font-size: 2.2rem; text-align: center; color: var(--primary-blue); margin-top: 0; margin-bottom: 40px; }
          
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 30px; }
         .card { background: #fff; padding: 35px; border-radius: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border-bottom: 4px solid var(--soft-green); }
         .card h3 { color: var(--primary-blue); font-family: 'Quicksand'; margin-top: 0; }
 
-        .feature-list { list-style: none; padding: 0; }
+        .feature-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
         .feature-list li { margin-bottom: 15px; padding-left: 30px; position: relative; }
         .feature-list li::before { content: '✓'; position: absolute; left: 0; color: var(--soft-green); font-weight: bold; }
 
         .schedule-box { background: var(--primary-blue); color: white; padding: 40px; border-radius: 30px; max-width: 800px; margin: 0 auto; }
-        .schedule-item { display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.2); padding: 12px 0; }
+        .schedule-item { display: flex; justify-content: space-between; gap: 16px; border-bottom: 1px solid rgba(255,255,255,0.2); padding: 12px 0; }
+        .schedule-item:last-child { border-bottom: none; }
 
-        .safety-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .safety-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
         .safety-card { background: #f0f7ff; padding: 25px; border-radius: 20px; border-left: 5px solid var(--warm-orange); }
 
         .neighborhood-tags {
@@ -304,7 +315,7 @@
                 display: flex; 
                 flex-wrap: wrap;
                 justify-content: center;
-                gap: 12px;
+                gap: 10px;
             }
             
             nav a {
@@ -313,16 +324,28 @@
                 font-size: 0.85rem;
             }
 
+            .hero { padding: 70px 6%; }
             .hero h1 { font-size: 2.2rem; }
+            .hero p { font-size: 1.05rem; }
             .brand-text { display: none; }
+
+            section { padding: 56px 6%; }
+            h2 { font-size: 1.8rem; margin-bottom: 28px; }
+            .card { padding: 24px; border-radius: 20px; }
+            .schedule-box { padding: 24px 20px; border-radius: 22px; }
+            .schedule-item { flex-direction: column; gap: 4px; padding: 10px 0; }
             
-            .methodologies-card { padding: 40px 20px; }
+            .methodologies-card { padding: 36px 20px; }
             .methodologies-card p { font-size: 1.1rem; }
-            .cta-button-prominent { padding: 18px 30px; font-size: 1rem; width: 85%; }
+            .cta-button-prominent { padding: 18px 24px; font-size: 1rem; width: 100%; max-width: 340px; }
             
-            .site-footer { flex-direction: column; text-align: center; align-items: center; padding: 40px 5%; }
+            .site-footer { flex-direction: column; text-align: center; align-items: center; padding: 40px 6%; }
             .footer-left, .footer-right { text-align: center; width: 100%; }
             .footer-right h3 { margin-top: 10px; }
+        }
+
+        @media (max-width: 600px) {
+            .feature-list { grid-template-columns: 1fr; }
         }
     </style>
 </head>
@@ -372,7 +395,7 @@
     <h2>Guidance & Growth</h2>
     <div class="card" style="max-width: 800px; margin: 0 auto;">
         <p>Our licensed multi-age family daycare setting (max 8 children) allows for personalized emotional support and co-regulation.</p>
-        <ul class="feature-list" style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+        <ul class="feature-list">
             <li>Positive Redirection</li>
             <li>Emotional Co-Regulation</li>
             <li>Problem-Solving Skills</li>
@@ -439,7 +462,7 @@
     <div class="footer-left">
         <img src="https://raw.githubusercontent.com/schoolhousechildcare/root/102d0757a520bf57d63d641a53a8d739fc3f777e/Logo%20School%20House.png" 
              alt="School House Childcare Logo" 
-             style="height: 50px; margin-bottom: 10px; mix-blend-mode: normal; filter: none; background: white; padding: 6px; border-radius: 12px;">
+             style="height: 50px; max-width: 100%; margin-bottom: 10px; mix-blend-mode: normal; filter: none; background: white; padding: 6px; border-radius: 12px;">
         <p><strong>School House Childcare</strong></p>
         <p>1506 Austin Avenue, Coquitlam, BC V3K 3P7</p>
         <p>Phone: <a href="tel:+16728674002">(672) 867-4002</a></p>
